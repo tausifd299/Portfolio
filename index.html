@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tausif Dalawai - Data Analyst</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6366f1;
+            --secondary: #8b5cf6;
+            --accent: #ec4899;
+            --light: #f8fafc;
+            --light-gray: #f1f5f9;
+            --text: #1e293b;
+            --text-dim: #64748b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background with Illustrations */
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            opacity: 0.05;
+        }
+
+        .bg-animation::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%);
+            animation: backgroundMove 30s ease-in-out infinite;
+        }
+
+        /* Floating geometric shapes */
+        .shape {
+            position: fixed;
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        .shape-1 {
+            top: 10%;
+            left: 10%;
+            width: 100px;
+            height: 100px;
+            animation: floatShape 20s infinite ease-in-out;
+        }
+
+        .shape-2 {
+            top: 60%;
+            right: 15%;
+            width: 150px;
+            height: 150px;
+            animation: floatShape 25s infinite ease-in-out reverse;
+        }
+
+        .shape-3 {
+            bottom: 15%;
+            left: 20%;
+            width: 80px;
+            height: 80px;
+            animation: floatShape 18s infinite ease-in-out;
+        }
+
+        .shape-4 {
+            top: 40%;
+            right: 30%;
+            width: 120px;
+            height: 120px;
+            animation: floatShape 22s infinite ease-in-out reverse;
+        }
+
+        @keyframes backgroundMove {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(5deg); }
+        }
+
+        @keyframes floatShape {
+            0%, 100% { 
+                transform: translate(0, 0) rotate(0deg);
+                opacity: 0.1;
+            }
+            25% { 
+                transform: translate(30px, -30px) rotate(90deg);
+                opacity: 0.15;
+            }
+            50% { 
+                transform: translate(-20px, 40px) rotate(180deg);
+                opacity: 0.08;
+            }
+            75% { 
+                transform: translate(40px, 20px) rotate(270deg);
+                opacity: 0.12;
+            }
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(99, 102, 241, 0.1);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        nav a {
+            color: var(--text);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            transition: width 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 4rem;
+            padding: 6rem 2rem 4rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .hero-avatar {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 2rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .hero-avatar svg {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 10px 30px rgba(99, 102, 241, 0.3));
+        }
+
+        .hero-illustration {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .hero-illustration svg {
+            width: 100%;
+            height: auto;
+        }
+
+        .float-anim-1 {
+            animation: floatElement 4s ease-in-out infinite;
+        }
+
+        .float-anim-2 {
+            animation: floatElement 5s ease-in-out infinite;
+        }
+
+        .float-anim-3 {
+            animation: floatElement 6s ease-in-out infinite;
+        }
+
+        @keyframes floatElement {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-content {
+            text-align: left;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.5rem;
+            color: var(--text-dim);
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 0 2rem;
+            color: var(--text-dim);
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 2rem;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-dim);
+        }
+
+        .contact-item svg {
+            color: var(--primary);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+
+        .btn {
+            padding: 0.875rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            opacity: 0;
+            animation: fadeIn 1s ease-out forwards;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+
+        section:nth-child(even) {
+            background: rgba(248, 250, 252, 0.9);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Experience */
+        .timeline {
+            position: relative;
+            padding-left: 3rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, var(--primary), var(--accent));
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .timeline-item:hover {
+            transform: translateX(10px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.5rem;
+            top: 1.5rem;
+            width: 12px;
+            height: 12px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+        }
+
+        .timeline-item h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item .company {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item .date {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .timeline-item li {
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+            color: var(--text-dim);
+        }
+
+        .timeline-item li::before {
+            content: '▹';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+
+        /* Projects Grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.1) 0%, transparent 70%);
+            transition: all 0.5s;
+        }
+
+        .project-card:hover::before {
+            top: -60%;
+            right: -60%;
+        }
+
+        .project-icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .project-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.3);
+        }
+
+        .project-card h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .project-tech {
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .project-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-card li {
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.5rem;
+            color: var(--text-dim);
+        }
+
+        .project-card li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .skill-category h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.2));
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            transition: all 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            transform: scale(1.05);
+        }
+
+        /* Education */
+        .education-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .education-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 2rem;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .education-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
+        }
+
+        .education-card h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-card .institution {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-card .date {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            transition: all 0.3s;
+            text-decoration: none;
+            color: var(--text);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+        }
+
+        .contact-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .contact-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(99, 102, 241, 0.2);
+            box-shadow: 0 -2px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-illustration {
+                order: -1;
+                max-width: 300px;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-content .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .hero-content p {
+                margin: 0 auto 2rem;
+            }
+
+            .contact-info {
+                justify-content: center;
+            }
+
+            .cta-buttons {
+                justify-content: center;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+
+            .timeline {
+                padding-left: 2rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation"></div>
+    
+    <!-- Animated floating shapes -->
+    <svg class="shape shape-1" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" fill="#6366f1" opacity="0.3"/>
+    </svg>
+    <svg class="shape shape-2" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <rect x="25" y="25" width="50" height="50" fill="#ec4899" opacity="0.3" rx="10"/>
+    </svg>
+    <svg class="shape shape-3" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="50,10 90,90 10,90" fill="#8b5cf6" opacity="0.3"/>
+    </svg>
+    <svg class="shape shape-4" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50,15 L85,85 L15,85 Z" fill="#6366f1" opacity="0.3"/>
+    </svg>
+
+    <nav>
+        <div class="container">
+            <div class="logo">TD</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="95" fill="url(#grad1)" opacity="0.2"/>
+                    <circle cx="100" cy="80" r="35" fill="url(#grad1)"/>
+                    <path d="M 40 150 Q 100 120 160 150 L 160 200 L 40 200 Z" fill="url(#grad1)"/>
+                    <circle cx="85" cy="75" r="3" fill="#fff"/>
+                    <circle cx="115" cy="75" r="3" fill="#fff"/>
+                    <path d="M 90 90 Q 100 95 110 90" stroke="#fff" stroke-width="2" fill="none"/>
+                </svg>
+            </div>
+            <h1>Tausif Dalawai</h1>
+            <div class="subtitle">Data Analyst | Data Science Enthusiast</div>
+            <p>Data-driven professional with expertise in SQL, Python, Power BI, and Excel. Focused on transforming complex data into actionable insights and building data-driven solutions.</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>tausifdalawai299@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span>+91 9324348900</span>
+                </div>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Mumbai, India</span>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-illustration">
+            <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <!-- Computer/Monitor -->
+                <rect x="150" y="200" width="200" height="140" rx="5" fill="url(#grad2)" opacity="0.8"/>
+                <rect x="160" y="210" width="180" height="100" fill="#1e293b"/>
+                <!-- Screen content - charts -->
+                <polyline points="180,280 200,260 220,270 240,250 260,265 280,245 300,255 320,240" stroke="#6366f1" stroke-width="3" fill="none"/>
+                <rect x="180" y="290" width="20" height="15" fill="#ec4899" opacity="0.7"/>
+                <rect x="210" y="285" width="20" height="20" fill="#ec4899" opacity="0.7"/>
+                <rect x="240" y="280" width="20" height="25" fill="#ec4899" opacity="0.7"/>
+                <rect x="270" y="275" width="20" height="30" fill="#ec4899" opacity="0.7"/>
+                <rect x="300" y="270" width="20" height="35" fill="#ec4899" opacity="0.7"/>
+                <!-- Stand -->
+                <rect x="230" y="340" width="40" height="5" fill="url(#grad2)" opacity="0.8"/>
+                <rect x="245" y="345" width="10" height="30" fill="url(#grad2)" opacity="0.8"/>
+                <rect x="210" y="375" width="80" height="5" fill="url(#grad2)" opacity="0.8"/>
+                <!-- Floating data elements -->
+                <g class="float-anim-1">
+                    <circle cx="100" cy="150" r="15" fill="#6366f1" opacity="0.3"/>
+                    <text x="95" y="155" fill="#fff" font-size="12" font-weight="bold">SQL</text>
+                </g>
+                <g class="float-anim-2">
+                    <circle cx="400" cy="180" r="15" fill="#8b5cf6" opacity="0.3"/>
+                    <text x="387" y="185" fill="#fff" font-size="10" font-weight="bold">Power BI</text>
+                </g>
+                <g class="float-anim-3">
+                    <circle cx="120" cy="300" r="15" fill="#ec4899" opacity="0.3"/>
+                    <text x="105" y="305" fill="#fff" font-size="10" font-weight="bold">Python</text>
+                </g>
+                <g class="float-anim-1">
+                    <circle cx="380" cy="320" r="15" fill="#6366f1" opacity="0.3"/>
+                    <text x="368" y="325" fill="#fff" font-size="12" font-weight="bold">Excel</text>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Quality Engineer</h3>
+                    <div class="company">Prime Sintek</div>
+                    <div class="date">September 2024 - May 2025</div>
+                    <ul>
+                        <li>Conducted comprehensive quality checks and inspections to ensure product standards</li>
+                        <li>Prepared detailed quality reports and documentation for management review</li>
+                        <li>Optimized manpower allocation for efficient quality operations and improved productivity</li>
+                        <li>Implemented quality control processes that reduced defects and improved operational efficiency</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Service Advisor</h3>
+                    <div class="company">Shreenath Hyundai</div>
+                    <div class="date">January 2024 - September 2024</div>
+                    <ul>
+                        <li>Managed end-to-end customer service operations and client relations</li>
+                        <li>Coordinated with workshop teams to ensure timely service delivery</li>
+                        <li>Improved customer satisfaction scores through enhanced service processes</li>
+                        <li>Streamlined communication between customers and technical teams</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="powerbi-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="10" y="30" width="15" height="60" fill="url(#powerbi-grad)" rx="2"/>
+                            <rect x="30" y="20" width="15" height="70" fill="url(#powerbi-grad)" rx="2"/>
+                            <rect x="50" y="40" width="15" height="50" fill="url(#powerbi-grad)" rx="2"/>
+                            <rect x="70" y="10" width="15" height="80" fill="url(#powerbi-grad)" rx="2"/>
+                            <circle cx="17.5" cy="25" r="3" fill="#ec4899"/>
+                            <circle cx="37.5" cy="15" r="3" fill="#ec4899"/>
+                            <circle cx="57.5" cy="35" r="3" fill="#ec4899"/>
+                            <circle cx="77.5" cy="5" r="3" fill="#ec4899"/>
+                        </svg>
+                    </div>
+                    <h3>D-Mart Sales Dashboard</h3>
+                    <div class="project-tech">Power BI | DAX | Data Visualization</div>
+                    <ul>
+                        <li>Developed dynamic sales dashboard analyzing regional trends and KPIs</li>
+                        <li>Implemented DAX functions for advanced calculations and metrics</li>
+                        <li>Created interactive visuals with slicers for drill-down analysis</li>
+                        <li>Enabled data-driven decision making for sales optimization</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="excel-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect x="20" y="20" width="60" height="60" fill="url(#excel-grad)" rx="4"/>
+                            <line x1="35" y1="20" x2="35" y2="80" stroke="#fff" stroke-width="2"/>
+                            <line x1="50" y1="20" x2="50" y2="80" stroke="#fff" stroke-width="2"/>
+                            <line x1="65" y1="20" x2="65" y2="80" stroke="#fff" stroke-width="2"/>
+                            <line x1="20" y1="35" x2="80" y2="35" stroke="#fff" stroke-width="2"/>
+                            <line x1="20" y1="50" x2="80" y2="50" stroke="#fff" stroke-width="2"/>
+                            <line x1="20" y1="65" x2="80" y2="65" stroke="#fff" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Adidas Sales Dashboard</h3>
+                    <div class="project-tech">Excel | PivotTables | Charts</div>
+                    <ul>
+                        <li>Designed interactive dashboard using advanced Excel features</li>
+                        <li>Analyzed sales performance by region, category, and sales method</li>
+                        <li>Utilized PivotTables, charts, and slicers for comprehensive insights</li>
+                        <li>Provided actionable insights for inventory and sales strategies</li>
+                    </ul>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="sql-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="50" cy="30" r="20" fill="url(#sql-grad)"/>
+                            <ellipse cx="50" cy="30" rx="20" ry="5" fill="#1e293b"/>
+                            <rect x="30" y="30" width="40" height="30" fill="url(#sql-grad)"/>
+                            <ellipse cx="50" cy="60" rx="20" ry="5" fill="#1e293b"/>
+                            <ellipse cx="50" cy="70" rx="20" ry="5" fill="url(#sql-grad)"/>
+                        </svg>
+                    </div>
+                    <h3>EV Charging Session Analysis</h3>
+                    <div class="project-tech">MySQL | SQL Queries | Data Analysis</div>
+                    <ul>
+                        <li>Developed comprehensive MySQL project with 15+ complex queries</li>
+                        <li>Analyzed EV charging session data for usage patterns and trends</li>
+                        <li>Generated insights on cost optimization and customer behavior</li>
+                        <li>Created data models for efficient query performance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data Analysis Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Advanced Excel</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">AutoCAD</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Excel Expertise</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PivotTables</span>
+                        <span class="skill-tag">VLOOKUP</span>
+                        <span class="skill-tag">HLOOKUP</span>
+                        <span class="skill-tag">Data Modeling</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Core Competencies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Cleaning</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Business Reporting</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Quality Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">Education & Certifications</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <h3>Master Program in Data Science and Analytics</h3>
+                    <div class="institution">IT Vedant, Mumbai</div>
+                    <div class="date">June 2025 - Present (Ongoing)</div>
+                </div>
+
+                <div class="education-card">
+                    <h3>Bachelor of Engineering in Automobile</h3>
+                    <div class="institution">Mumbai University</div>
+                    <div class="date">2019 - 2023</div>
+                </div>
+
+                <div class="education-card">
+                    <h3>Professional Certifications</h3>
+                    <div class="institution">IT Vedant</div>
+                    <ul style="margin-top: 1rem;">
+                        <li>Certified in Advanced Excel</li>
+                        <li>Certified in Power BI</li>
+                        <li>Certified in MySQL</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <a href="mailto:tausifdalawai299@gmail.com" class="contact-card">
+                    <div class="icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>tausifdalawai299@gmail.com</p>
+                </a>
+
+                <a href="tel:+919324348900" class="contact-card">
+                    <div class="icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+91 9324348900</p>
+                </a>
+
+                <div class="contact-card">
+                    <div class="icon">
+                        <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Mumbai, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Tausif Dalawai. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; color: var(--text-dim);">Data Analyst | Turning Data into Insights</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animate sections on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeIn 1s ease-out forwards';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Active nav link
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.style.color = '';
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.style.color = 'var(--primary)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
