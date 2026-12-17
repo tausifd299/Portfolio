@@ -34,7 +34,7 @@ Data Analyst Executive with hands-on experience in business reporting, data anal
 - Developing production tracking and workflow automation solutions.
 
 ## 🎓 Education & Certifications
-- **Master's:** Data Science & Data Analytics – IT Vedant
+- **Master's Program:** Data Science & Data Analytics – IT Vedant
 - **B.E.:** Automobile Engineering – SCOE, Kharghar
 - **Certifications:** Advanced Excel, Power BI, MySQL – IT Vedant
 
