@@ -32,8 +32,6 @@ I enjoy working with data, understanding business requirements, and turning raw 
 
 **Database & Programming**
 - MySQL
-- SQL
-- Python (Learning)
 
 **Other Skills**
 - Data Cleaning
