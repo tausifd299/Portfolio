@@ -8,11 +8,11 @@ Data Analyst Executive with hands-on experience in business reporting, data anal
 - 📊 Experience in Power BI dashboards, MIS reports, and business analysis.
 - ⚙️ Developing Google Sheets-based tracking and automation solutions using Apps Script with AI assistance.
 - 🎓 B.E. in Automobile Engineering.
-- 📚 Pursuing Master's in Data Science & Data Analytics.
+- 📚 Master's Program in Data Science & Data Analytics.
 
 ## 🛠️ Technical Skills
 - **Analytics:** Advanced Excel, Power BI, DAX, Power Query, Google Sheets
-- **Database:** MySQL (Learning)
+- **Database:** MySQL(Basics)
 - **Development:** Google Apps Script, HTML, CSS, JavaScript (AI-assisted)
 - **Other:** Data Cleaning, Data Visualization, KPI Reporting, MIS Reporting, Dashboard Development
 
