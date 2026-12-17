@@ -2,9 +2,11 @@
 
 ### Data Analyst | MIS Executive | Power BI Developer
 
-I'm a Data Analyst with hands-on experience in business reporting, data analysis, and dashboard development. Currently working at **Sealinkers Pvt. Ltd.**, where I work with business data to create interactive Power BI dashboards, automate reporting processes, and provide meaningful insights to support management decisions.
+I am a Data Analyst Executive with hands-on experience in business data analysis, MIS reporting, dashboard development, and reporting automation.
 
-I enjoy working with data, understanding business requirements, and turning raw information into clear and useful reports.
+Currently working at **Sealinkers Pvt. Ltd.**, where I develop interactive Power BI dashboards, prepare business reports, analyze sales and customer performance, and build Google Sheets-based tracking and automation solutions to support management decisions.
+
+I enjoy transforming raw data into meaningful insights through data analysis, visualization, and business intelligence.
 
 ---
 
@@ -13,9 +15,11 @@ I enjoy working with data, understanding business requirements, and turning raw 
 - 💼 Currently working as a **Data Analyst Executive at Sealinkers Pvt. Ltd.**
 - 📊 Experienced in developing interactive Power BI dashboards and MIS reports.
 - 📈 Working on Sales Performance, Customer Analysis, and Outstanding Management Reports.
-- 📗 Skilled in Microsoft Excel, Power BI, and MySQL.
+- ⚙️ Building Google Sheets-based production tracking and automation solutions using Google Apps Script with AI assistance.
+- 📗 Hands-on experience with Microsoft Excel, Advanced Excel, Power BI, and Google Sheets.
+- 🗄️ Currently learning MySQL and SQL for data analysis.
 - 🎓 B.E. in Automobile Engineering.
-- 📚 Master's Program in Data Science & Data Analytics.
+- 📚 Pursuing a Master's Program in Data Science & Data Analytics.
 - 🎯 Interested in Data Analytics, Business Intelligence, and MIS Reporting.
 
 ---
@@ -25,50 +29,54 @@ I enjoy working with data, understanding business requirements, and turning raw 
 **Data Analysis & Reporting**
 - Microsoft Excel
 - Advanced Excel
+- Pivot Tables & Lookup Functions
 - Power BI
 - DAX
 - Power Query
 - Google Sheets
+- MIS Reporting
 
 **Database & Programming**
-- MySQL
+- MySQL (Learning)
+- Google Apps Script
+- HTML, CSS & JavaScript (Dashboard development with AI assistance)
 
 **Other Skills**
-- Data Cleaning
+- Data Cleaning & Transformation
 - Data Visualization
 - KPI Reporting
-- MIS Reporting
 - Business Analysis
 - Dashboard Development
+- Reporting Automation
 
 ---
 
 ## 📊 Featured Projects
 
-Here are some of the projects I have worked on to improve my analytical and technical skills.
-
 | Project | Tools |
 |---|---|
 | Sales Performance Dashboard | Power BI, Excel |
 | Outstanding Management Dashboard | Power BI, Excel |
+| Production Tracking & Automation Dashboard | Google Sheets, Apps Script, HTML, CSS, JavaScript, AI Assistance |
 | EV Charging Data Analysis | MySQL |
 
 ---
 
 ## 💼 Professional Experience
 
-**Data Analyst Executive – Sealinkers Pvt. Ltd.**
+### Data Analyst Executive – Sealinkers Pvt. Ltd.
 
-- Developing interactive Power BI dashboards for business reporting.
+- Developing interactive Power BI dashboards for business reporting and performance monitoring.
 - Preparing monthly, quarterly, and yearly sales reports.
 - Analyzing customer performance, sales trends, and product contributions.
-- Creating outstanding and overdue payment reports.
+- Creating outstanding and overdue payment reports for business monitoring.
 - Managing Excel and Google Sheets-based reporting systems.
-- Providing customized reports and business insights for management.
+- Developing production tracking and workflow automation solutions using Google Sheets and Apps Script with AI assistance.
+- Preparing customized reports and providing meaningful business insights to management.
 
 ---
 
 ## 🎓 Education
 
-- **Master's Program in Data Science & Data Analytics**
-- **Bachelor of Engineering (Automobile Engineering)**
+- **Master's Program in Data Science & Data Analytics** – IT Vedant
+-
